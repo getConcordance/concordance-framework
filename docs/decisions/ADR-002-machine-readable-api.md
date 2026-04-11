@@ -6,16 +6,16 @@
 
 ## Context
 
-The framework is published as a human-readable web page. AI agents and workflow tools need structured data to consume standards programmatically. gstack and similar tools need a data source to ground engineering review skills against external standards.
+The framework is published as a human-readable web page. AI agents and workflow tools need structured data to consume protocols programmatically. gstack and similar tools need a data source to ground engineering review skills against external protocols.
 
 ## Decision
 
 Publish a public, unauthenticated JSON API at:
 ```
-https://getconcordance.com/api/framework/standards
+https://getconcordance.com/api/framework/protocols
 ```
 
-Returns all 50 standards with id, name, phase, description, velocityGovernance flag, velocityRisk, and deep links. CORS open (*). Cache-Control 1 hour.
+Returns all 50 protocols with id, name, phase, description, velocityGovernance flag, velocityRisk, and deep links. CORS open (*). Cache-Control 1 hour.
 
 ## Rationale
 

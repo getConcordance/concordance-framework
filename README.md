@@ -2,7 +2,7 @@
 
 **The open SDLC standard for measuring engineering practice maturity.**
 
-50 standards across 6 phases. Evidence-based. No surveys. No self-assessments. Free to adopt under CC BY 4.0.
+50 protocols across 6 phases. Evidence-based. No surveys. No self-assessments. Free to adopt under CC BY 4.0.
 
 ## The problem
 
@@ -12,28 +12,28 @@ The Concordance Framework gives engineering teams a shared vocabulary and measur
 
 ## The standard
 
-| Phase | Standards |
+| Phase | Protocols |
 |-------|-----------|
-| Requirements | 8 standards |
-| Design | 6 standards |
-| Development | 11 standards |
-| Testing | 9 standards |
-| Release | 8 standards |
-| Operations | 8 standards |
+| Requirements | 8 protocols |
+| Design | 6 protocols |
+| Development | 11 protocols |
+| Testing | 9 protocols |
+| Release | 8 protocols |
+| Operations | 8 protocols |
 
 **Full reference:** [getconcordance.com/framework](https://getconcordance.com/framework)
 
 ## Machine-readable
 
 ```bash
-curl https://getconcordance.com/api/framework/standards
+curl https://getconcordance.com/api/framework/protocols
 ```
 
-Returns all 50 standards with descriptions, phase, data source, and `velocityGovernance` flags for the standards that degrade fastest under AI acceleration.
+Returns all 50 protocols with descriptions, phase, data source, and `velocityGovernance` flags for the protocols that degrade fastest under AI acceleration.
 
 ## Velocity Governance
 
-10 standards carry elevated risk when development velocity increases due to AI tooling. Documented at [velocitygovernance.com](https://velocitygovernance.com) and flagged in the API response as `"velocityGovernance": true`.
+10 protocols carry elevated risk when development velocity increases due to AI tooling. Documented at [velocitygovernance.com](https://velocitygovernance.com) and flagged in the API response as `"velocityGovernance": true`.
 
 ```json
 {
@@ -56,11 +56,11 @@ Returns all 50 standards with descriptions, phase, data source, and `velocityGov
 | 4 | Managed | Measured and actively improved. Data-driven. |
 | 5 | Optimizing | Continuous improvement embedded in culture. |
 
-Level 3 (Defined) is the professional baseline. Most teams targeting SOC 2 or ISO 27001 should be at 3 or above across all standards.
+Level 3 (Defined) is the professional baseline. Most teams targeting SOC 2 or ISO 27001 should be at 3 or above across all protocols.
 
 ## Compliance mapping
 
-The 50 standards map to SOC 2 Trust Services Criteria and ISO 27001:2022 Annex A controls. See [getconcordance.com/compliance-mapping](https://getconcordance.com/compliance-mapping).
+The 50 protocols map to SOC 2 Trust Services Criteria and ISO 27001:2022 Annex A controls. See [getconcordance.com/compliance-mapping](https://getconcordance.com/compliance-mapping).
 
 ## Adopt it
 
@@ -71,7 +71,7 @@ Add this to your engineering handbook:
 ```
 Engineering practices at [COMPANY] are aligned to The Concordance Framework v1.0
 (https://getconcordance.com/framework). All teams target a minimum maturity
-level of 3 (Defined) across all 50 standards.
+level of 3 (Defined) across all 50 protocols.
 ```
 
 ## Scoring
